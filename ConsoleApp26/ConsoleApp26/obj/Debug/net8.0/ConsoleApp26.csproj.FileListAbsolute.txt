@@ -1,0 +1,14 @@
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\ConsoleApp26.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\ConsoleApp26.AssemblyInfoInputs.cache
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\ConsoleApp26.AssemblyInfo.cs
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\ConsoleApp26.csproj.CoreCompileInputs.cache
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\ConsoleApp26.genruntimeconfig.cache
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\bin\Debug\net8.0\CodeAI.exe
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\bin\Debug\net8.0\CodeAI.deps.json
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\bin\Debug\net8.0\CodeAI.runtimeconfig.json
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\bin\Debug\net8.0\CodeAI.dll
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\bin\Debug\net8.0\CodeAI.pdb
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\CodeAI.dll
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\refint\CodeAI.dll
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\CodeAI.pdb
+C:\Users\Silvia\source\repos\ConsoleApp26\ConsoleApp26\obj\Debug\net8.0\ref\CodeAI.dll
